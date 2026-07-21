@@ -11,7 +11,7 @@ def SumOfDigitsOfEachListElement(nums):
 
 nums = [12,20,32,11,86]
 print(SumOfDigitsOfEachListElement(nums))
-    
+print("aaa")
 
 
 
