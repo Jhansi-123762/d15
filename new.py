@@ -1,2 +1,2 @@
 def name_new(s):
-    print("Hi Jhansi")
+    print("Hi Maha")
